@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, follow" />
+  <title>404 — Page Not Found | Farooq Khaled</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%2303030d'/><text x='50' y='67' font-family='Arial,sans-serif' font-size='42' font-weight='bold' fill='%23D4AF37' text-anchor='middle'>FK</text></svg>" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        onerror="this.onerror=null;this.href='https://use.fontawesome.com/releases/v6.5.0/css/all.css'" />
+  <style>
+    .page-404 {
+      min-height: 100vh; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; text-align: center;
+      padding: 40px 28px; position: relative; z-index: 1;
+    }
+    .err-code {
+      font-family: var(--font-heading);
+      font-size: clamp(6rem, 20vw, 12rem);
+      font-weight: 800; line-height: 1;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold2) 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+      margin-bottom: 16px;
+    }
+    .err-title { font-family: var(--font-heading); font-size: 1.6rem; font-weight: 700; margin-bottom: 12px; }
+    .err-sub { color: var(--muted2); font-size: 1rem; max-width: 400px; margin: 0 auto 36px; line-height: 1.7; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 28px; border-radius: 12px; font-size: 0.9rem;
+      font-weight: 600; text-decoration: none; border: 1px solid transparent;
+      cursor: pointer; font-family: var(--font-body);
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      color: var(--bg); transition: transform .2s, box-shadow .2s;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(232,184,75,.3); }
+    .btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <div class="page-404">
+    <div class="err-code" aria-hidden="true">404</div>
+    <h1 class="err-title">Page Not Found</h1>
+    <p class="err-sub">Looks like this page doesn't exist. Let's get you back on track.</p>
+    <a href="/" class="btn"><i class="fas fa-home" aria-hidden="true"></i> Back to Home</a>
+  </div>
+</body>
+</html>
